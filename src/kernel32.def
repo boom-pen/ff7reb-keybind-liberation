@@ -1,0 +1,10 @@
+LIBRARY kernel32.dll
+EXPORTS
+  CloseHandle
+  CreateFileW
+  FlushInstructionCache
+  GetCurrentProcess
+  GetModuleFileNameW
+  GetModuleHandleW
+  VirtualProtect
+  WriteFile
